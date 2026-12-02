@@ -206,7 +206,7 @@ export default function PriorityCards() {
                 <div className="priority-actions">
                   <a
                     className="priority-action priority-action--light"
-                    href="#axes"
+                    href="#priorites"
                     aria-haspopup="dialog"
                     onClick={(event) => {
                       event.preventDefault();

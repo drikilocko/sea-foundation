@@ -125,6 +125,7 @@ export const englishCopy = {
   "l’éducation, la santé et l’entrepreneuriat des jeunes au Togo.":
     "education, health and entrepreneurship for young people in Togo.",
   "La Fondation s’appuie sur l’engagement de son président et porte la vision d’une jeunesse en bonne santé, entreprenante et actrice du développement.": "The Foundation builds on its president's commitment and carries the vision of healthy, enterprising young people who drive development.",
+  "De 2024 à 2028, la Fondation concentre son action sur les jeunes de 15 à 35 ans autour de trois secteurs : la santé, l’éducation et le sport, l’entrepreneuriat. À l’horizon 2028, elle veut améliorer durablement leurs conditions de vie grâce à des approches innovantes et contribuer aux objectifs de développement du Togo.": "From 2024 to 2028, the Foundation focuses its work on young people aged 15 to 35 across three sectors: health, education and sport, and entrepreneurship. By 2028, it aims to lastingly improve their living conditions through innovative approaches and to contribute to Togo's development goals.",
   "Découvrir notre vision": "Discover our vision",
   "Pourquoi agir ?": "Why take action?",
   "Le potentiel est immense. Les obstacles aussi.":

@@ -24,7 +24,7 @@ export default function HomeFooter() {
               <a href="#priorites">{t("Santé & bien-être")}</a>
               <a href="#priorites">{t("Éducation & sport")}</a>
               <a href="#priorites">{t("Entrepreneuriat")}</a>
-              <a href="#axes">{t("Découvrir nos actions")}</a>
+              <a href="#priorites">{t("Découvrir nos actions")}</a>
             </nav>
             <div className="footer-column">
               <h2>{t("Nous contacter")}</h2>

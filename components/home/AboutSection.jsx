@@ -23,7 +23,12 @@ export default function AboutSection() {
                 "La Fondation s’appuie sur l’engagement de son président et porte la vision d’une jeunesse en bonne santé, entreprenante et actrice du développement.",
               )}
             </p>
-            <a className="about-link" href="#vision">
+            <p>
+              {t(
+                "De 2024 à 2028, la Fondation concentre son action sur les jeunes de 15 à 35 ans autour de trois secteurs : la santé, l’éducation et le sport, l’entrepreneuriat. À l’horizon 2028, elle veut améliorer durablement leurs conditions de vie grâce à des approches innovantes et contribuer aux objectifs de développement du Togo.",
+              )}
+            </p>
+            <a className="about-link" href="#engagements">
               {t("Découvrir notre vision")}{" "}
               <span className="arrow">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -32,43 +37,22 @@ export default function AboutSection() {
               </span>
             </a>
           </div>
-          <div className="context-summary" id="contexte">
-            <span className="eyebrow">{t("Pourquoi agir ?")}</span>
-            <h3 className="section-heading">
-              {t("Le potentiel est immense. Les obstacles aussi.")}
-            </h3>
-            <p>
-              {t(
-                "Face au chômage, au sous-emploi et aux difficultés d’accès aux soins, la Fondation relie santé, éducation, sport et insertion économique.",
-              )}
-            </p>
-          </div>
-          <div className="context-facts" aria-label="Repères sur la jeunesse au Togo">
+          <div className="context-facts" aria-label="Repères sur l’engagement de la Fondation">
+            <div className="context-fact">
+              <strong>2024–2028</strong>
+              <span>{t("Cinq années d’engagement")}</span>
+            </div>
             <div className="context-fact">
               <strong>{t("15–35 ans")}</strong>
               <span>{t("Tranche d’âge au cœur des actions de SEA Foundation.")}</span>
             </div>
             <div className="context-fact">
-              <strong>8 095 498</strong>
-              <span>
-                {t("Habitants recensés au RGPH-5 de novembre 2022.")}
-              </span>
+              <strong>03</strong>
+              <span>{t("Santé · éducation et sport · entrepreneuriat")}</span>
             </div>
             <div className="context-fact">
-              <strong>6,8 % / 26 %</strong>
-              <span>
-                {t(
-                  "Chômage et sous-emploi des jeunes de 15 à 34 ans.",
-                )}
-              </span>
-            </div>
-            <div className="context-fact">
-              <strong>53 % / 47 %</strong>
-              <span>
-                {t(
-                  "Répartition de la population entre zones rurales et urbaines.",
-                )}
-              </span>
+              <strong>2028</strong>
+              <span>{t("Horizon de notre vision pour la jeunesse")}</span>
             </div>
           </div>
         </div>
