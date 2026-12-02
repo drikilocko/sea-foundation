@@ -6,8 +6,6 @@ import AboutSection from "@/components/home/AboutSection";
 import PrioritiesSection from "@/components/home/PrioritiesSection";
 import ImpactSection from "@/components/home/ImpactSection";
 import NewsSection from "@/components/home/NewsSection";
-import AxesSection from "@/components/home/AxesSection";
-import VisionSection from "@/components/home/VisionSection";
 import ApproachSection from "@/components/home/ApproachSection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import PartnersSection from "@/components/home/PartnersSection";
@@ -23,8 +21,6 @@ export default function HomePage() {
         <PrioritiesSection />
         <ImpactSection />
         <NewsSection />
-        <AxesSection />
-        <VisionSection />
         <ApproachSection />
         <TestimonialsSection />
         <PartnersSection />
