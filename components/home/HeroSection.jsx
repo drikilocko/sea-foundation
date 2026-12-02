@@ -14,7 +14,8 @@ export default function HeroSection() {
             <h1 className="sea-headline">
               <span className="sea-headline__line light">{t("L’Afrique")}</span>{" "}
               <span className="sea-headline__line light">{t("de demain")}</span>{" "}
-              <span className="sea-headline__line">{t("commence avec nous.")}</span>
+              <span className="sea-headline__line">{t("commence")}</span>{" "}
+              <span className="sea-headline__line">{t("avec nous.")}</span>
             </h1>
             <div className="sea-kicker">{t("Des jeunes, par les jeunes, pour les jeunes.")}</div>
             <Link className="button sea-hero-cta" href="/inscription/">
