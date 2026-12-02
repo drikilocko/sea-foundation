@@ -14,7 +14,9 @@
 /* Seule la barre passe devant la vue : l’en-tête de l’accueil ne forme plus de calque
    à part, pour que le hero (et son carrousel) reste derrière la vue. */
 html.is-priority-story-open .topbar { z-index: auto; }
-html.is-priority-story-open .site-header-slot { z-index: 96; }
+/* Le header glisse au-dessus de la vue (z-index 96) mais ne doit pas intercepter le scroll
+   ni le clic « Fermer » : il laisse passer les événements vers la vue en dessous. */
+html.is-priority-story-open .site-header-slot { z-index: 96; pointer-events: none; }
 /* Pendant la vue, le header remonte et s’efface en douceur, puis revient à la fermeture. */
 html.is-priority-story-open .sea-header-panel,
 html.is-priority-story-open .sea-header-panel.is-scroll-nav,
