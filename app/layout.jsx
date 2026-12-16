@@ -22,6 +22,14 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
+  if (process.env.NODE_ENV === "production") {
+    return (
+      <html lang="fr">
+        <body style={{ background: "#fff" }} />
+      </html>
+    );
+  }
+
   return (
     <html
       lang="fr"
